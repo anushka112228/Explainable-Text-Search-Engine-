@@ -1,0 +1,1 @@
+Football and cricket are two of the most popular sports played around the world. Football requires speed and teamwork while cricket requires patience and strategy. Many machine learning models are now used in sports analytics to predict player performance and match outcomes. Python is also used by sports analysts to build these prediction models.

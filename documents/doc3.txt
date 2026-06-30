@@ -1,0 +1,1 @@
+Cooking is both an art and a science that requires precision and creativity. Indian cooking uses a wide variety of spices to bring out rich flavors in every dish. Many home cooks today use recipe apps and machine learning based recommendation systems to discover new recipes. Python based tools are increasingly used to build these recipe recommendation engines.

@@ -1,0 +1,5 @@
+*.exe
+*.o
+*.out
+search
+output.txt

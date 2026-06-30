@@ -1,0 +1,1 @@
+Python is a popular programming language used for machine learning, web development, and automation. Python has simple syntax which makes it beginner friendly. Many machine learning libraries like TensorFlow and PyTorch are built using Python. Developers use Python for data science and artificial intelligence projects because of its large community support.

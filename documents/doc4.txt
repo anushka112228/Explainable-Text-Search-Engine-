@@ -1,0 +1,1 @@
+Data structures and algorithms form the foundation of efficient programming. Hash maps, trees, and graphs are commonly used data structures. Python provides built in support for dictionaries which work like hash maps. Machine learning engineers often use these data structures to optimize the performance of their models and pipelines.
